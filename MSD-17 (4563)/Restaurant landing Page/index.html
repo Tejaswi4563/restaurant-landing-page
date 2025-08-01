@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Taj - Experience Culinary Excellence</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <h1>Welcome to Hotel Taj</h1>
+      <p>Where every dish tells a story of exquisite taste and tradition.</p>
+      <a href="#reservation" class="btn">Book a Table</a>
+    </div>
+  </section>
+
+  <header class="navbar">
+    <div class="logo">Hotel Taj</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Our Culinary Journey</h2>
+      <p>At Hotel Taj, we are passionate about creating unforgettable dining experiences. Our chefs meticulously craft each dish using the freshest local ingredients, blending authentic flavors with innovative techniques. From our elegant ambiance to our warm hospitality, we ensure every visit is a celebration of taste and comfort.</p>
+    </div>
+  </section>
+
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <h2>Savor Our Exquisite Menu</h2>
+      <div class="filters">
+        <button onclick="filterMenu('all')">All Delights</button>
+        <button onclick="filterMenu('veg')">Vegetarian Specials</button>
+        <button onclick="filterMenu('nonveg')">Non-Vegetarian Mains</button>
+        <button onclick="filterMenu('special')">Chef's Recommendations</button>
+      </div>
+      <div class="menu-items">
+        <div class="item veg">
+          <h3>Paneer Tikka</h3>
+          <p>Marinated cottage cheese grilled to perfection. <span class="price">$12.99</span></p>
+        </div>
+        <div class="item nonveg">
+          <h3>Chicken Biryani</h3>
+          <p>Fragrant basmati rice cooked with tender chicken and aromatic spices. <span class="price">$18.50</span></p>
+        </div>
+        <div class="item special">
+          <h3>Chef's Special Pasta</h3>
+          <p>A unique pasta creation with seasonal ingredients. <span class="price">$15.75</span></p>
+        </div>
+        <div class="item veg">
+          <h3>Veg Manchurian</h3>
+          <p>Crispy vegetable dumplings tossed in a savory sauce. <span class="price">$10.25</span></p>
+        </div>
+        <div class="item nonveg">
+          <h3>Grilled Salmon</h3>
+          <p>Perfectly grilled salmon with a side of seasonal vegetables. <span class="price">$22.00</span></p>
+        </div>
+        <div class="item special">
+          <h3>Tandoori Prawns</h3>
+          <p>Juicy prawns marinated and cooked in a traditional tandoor. <span class="price">$20.00</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <h2>A Glimpse of Hotel Taj</h2>
+      <div class="gallery-grid">
+        <img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Restaurant Interior">
+        <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Delicious Food Platter">
+        <img src="https://images.pexels.com/photos/2923034/pexels-photo-2923034.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260" alt="Elegant Dining Setup">
+        <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Chef Preparing Food">
+        <img src="https://images.pexels.com/photos/1058277/pexels-photo-1058277.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Dessert Platter">
+        <img src="https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Restaurant Exterior">
+      </div>
+    </div>
+  </section>
+
+  <section id="reservation" class="section reservation-section">
+    <div class="container">
+      <h2>Reserve Your Table</h2>
+      <p class="section-description">Plan your perfect dining experience with us. Book a table effortlessly.</p>
+      <form class="reservation-form" id="reservation-form">
+        <input type="text" placeholder="Your Full Name" required>
+        <input type="email" placeholder="Your Email Address" required>
+        <input type="tel" placeholder="Your Phone Number" required>
+        <input type="number" placeholder="Number of Guests" min="1" required>
+        <input type="datetime-local" required>
+        <textarea placeholder="Any Special Requests or Occasion (e.g., birthday, anniversary)"></textarea>
+        <button type="submit" class="btn">Confirm Reservation</button>
+      </form>
+      <div id="confirmation-message" class="confirmation-message">
+        <h2>Booking Confirmed!</h2>
+        <p>Thank you for your reservation. We look forward to welcoming you to Hotel Taj. A confirmation email with all the details has been sent to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="section location-section">
+    <div class="container">
+      <h2>Find Us</h2>
+      <p class="section-description">Visit us at our elegant location in Guntur.</p>
+      <address>
+        Hotel Taj, Thatibellam near Amaravathi Road,<br>
+        Guntur, Andhra Pradesh 522007
+      </address>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.653457599723!2d80.40748117498751!3d16.353386684347784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a06ea0d3a242f%3A0xc3f83c162d0f0d23!2sThatibellam%2C%20Guntur%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1719293427958!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="section blog-section">
+    <div class="container">
+      <h2>From Our Culinary Blog</h2>
+      <p class="section-description">Dive into our world of flavors: discover chef's secrets, seasonal specials, and food stories.</p>
+      <div class="blog-preview">
+        <h3>The Art of Authentic Biryani</h3>
+        <p>Explore the intricate process of creating our signature Chicken Biryani, a dish loved by many...</p>
+        <a href="#" class="btn-small">Read More</a>
+      </div>
+      <div class="blog-preview">
+        <h3>Seasonal Delights: Summer Menu</h3>
+        <p>Discover the fresh, vibrant dishes we've crafted for the summer season, featuring local produce...</p>
+        <a href="#" class="btn-small">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Hotel Taj. All rights reserved. | Experience the Authentic Taste of India</p>
+      <div class="social-links">
+        <a href="#"><img src="https://img.icons8.com/ios-filled/25/ffffff/facebook-new.png" alt="Facebook"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/25/ffffff/instagram-new.png" alt="Instagram"></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/25/ffffff/twitter--v1.png" alt="Twitter"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
