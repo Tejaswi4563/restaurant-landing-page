@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1850" viewBox="0 0 1280 1850" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Taj restaurant landing page mockup</title>
+  <desc id="desc">A screenshot-style preview of a luxury restaurant landing page.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1d1b1a"/>
+      <stop offset="100%" stop-color="#0e0b0a"/>
+    </linearGradient>
+    <linearGradient id="heroGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1a120d" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0e0b0a" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0%" stop-color="#efc978"/>
+      <stop offset="100%" stop-color="#c7923f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="1850" fill="url(#bgGrad)"/>
+
+  <g>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#heroGrad)"/>
+    <rect x="0" y="0" width="1280" height="720" fill="#000" opacity="0.25"/>
+
+    <g opacity="0.22">
+      <circle cx="120" cy="160" r="2" fill="#fff"/>
+      <circle cx="180" cy="120" r="2" fill="#fff"/>
+      <circle cx="240" cy="170" r="2" fill="#fff"/>
+      <circle cx="320" cy="130" r="2" fill="#fff"/>
+      <circle cx="440" cy="190" r="2" fill="#fff"/>
+      <circle cx="510" cy="120" r="2" fill="#fff"/>
+      <circle cx="620" cy="160" r="2" fill="#fff"/>
+      <circle cx="720" cy="140" r="2" fill="#fff"/>
+      <circle cx="860" cy="180" r="2" fill="#fff"/>
+      <circle cx="980" cy="130" r="2" fill="#fff"/>
+      <circle cx="1090" cy="170" r="2" fill="#fff"/>
+      <circle cx="1180" cy="150" r="2" fill="#fff"/>
+    </g>
+
+    <rect x="0" y="0" width="1280" height="90" fill="#0d0b0a" opacity="0.4"/>
+    <text x="120" y="56" font-family="Georgia, serif" font-size="28" fill="#f8e7bf" font-weight="700">Hotel Taj</text>
+    <g font-family="Arial, sans-serif" font-size="15" fill="#f3e9d8" font-weight="600">
+      <text x="710" y="56">Home</text>
+      <text x="790" y="56">About Us</text>
+      <text x="890" y="56">Menu</text>
+      <text x="960" y="56">Gallery</text>
+      <text x="1045" y="56">Reservation</text>
+      <text x="1160" y="56">Location</text>
+    </g>
+
+    <g transform="translate(120,200)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="64" fill="#f9f3eb" font-weight="700">Welcome to Hotel Taj</text>
+      <text x="0" y="78" font-family="Arial, sans-serif" font-size="23" fill="#f0e1c7">Where every dish tells a story of exquisite taste and tradition.</text>
+      <rect x="0" y="120" width="180" height="52" rx="26" fill="url(#gold)"/>
+      <text x="38" y="152" font-family="Arial, sans-serif" font-size="20" fill="#1f130d" font-weight="700">Book a Table</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,720)">
+    <rect x="0" y="0" width="1280" height="1130" fill="#f5f0ea"/>
+
+    <g transform="translate(120,90)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="38" fill="#2a211d" font-weight="700">About Our Culinary Journey</text>
+      <text x="0" y="60" font-family="Arial, sans-serif" font-size="18" fill="#524741">At Hotel Taj, we are passionate about creating unforgettable dining experiences.</text>
+      <text x="0" y="90" font-family="Arial, sans-serif" font-size="18" fill="#524741">Our chefs meticulously craft each dish using the freshest local ingredients.</text>
+      <g transform="translate(0,130)">
+        <rect x="0" y="0" width="420" height="180" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+        <rect x="25" y="25" width="95" height="95" rx="18" fill="#f2e7d9"/>
+        <text x="52" y="82" font-family="Arial, sans-serif" font-size="32" fill="#b8894a" font-weight="700">✦</text>
+        <text x="140" y="55" font-family="Georgia, serif" font-size="26" fill="#2a211d" font-weight="700">Authentic Flavors</text>
+        <text x="140" y="90" font-family="Arial, sans-serif" font-size="16" fill="#5a4d49">Traditional recipes</text>
+        <text x="140" y="112" font-family="Arial, sans-serif" font-size="16" fill="#5a4d49">crafted with a modern touch.</text>
+      </g>
+      <g transform="translate(480,130)">
+        <rect x="0" y="0" width="420" height="180" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+        <rect x="25" y="25" width="95" height="95" rx="18" fill="#f2e7d9"/>
+        <text x="52" y="82" font-family="Arial, sans-serif" font-size="32" fill="#b8894a" font-weight="700">★</text>
+        <text x="140" y="55" font-family="Georgia, serif" font-size="26" fill="#2a211d" font-weight="700">Exquisite Ambiance</text>
+        <text x="140" y="90" font-family="Arial, sans-serif" font-size="16" fill="#5a4d49">Warm lighting and refined</text>
+        <text x="140" y="112" font-family="Arial, sans-serif" font-size="16" fill="#5a4d49">dining spaces for every occasion.</text>
+      </g>
+    </g>
+
+    <g transform="translate(120,470)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="38" fill="#2a211d" font-weight="700">Savor Our Exquisite Menu</text>
+      <g transform="translate(0,40)">
+        <rect x="0" y="0" width="120" height="38" rx="19" fill="#f4d69c"/>
+        <text x="18" y="26" font-family="Arial, sans-serif" font-size="15" fill="#3d2c25" font-weight="700">All Delights</text>
+        <rect x="140" y="0" width="165" height="38" rx="19" fill="#efe8e1"/>
+        <text x="170" y="26" font-family="Arial, sans-serif" font-size="15" fill="#3d2c25" font-weight="700">Vegetarian Specials</text>
+        <rect x="325" y="0" width="180" height="38" rx="19" fill="#efe8e1"/>
+        <text x="345" y="26" font-family="Arial, sans-serif" font-size="15" fill="#3d2c25" font-weight="700">Non-Vegetarian Mains</text>
+        <rect x="525" y="0" width="195" height="38" rx="19" fill="#efe8e1"/>
+        <text x="548" y="26" font-family="Arial, sans-serif" font-size="15" fill="#3d2c25" font-weight="700">Chef's Recommendations</text>
+      </g>
+
+      <g transform="translate(0,110)">
+        <g>
+          <rect x="0" y="0" width="350" height="128" rx="18" fill="#ffffff" filter="url(#shadow)"/>
+          <text x="22" y="42" font-family="Georgia, serif" font-size="24" fill="#2a211d" font-weight="700">Paneer Tikka</text>
+          <text x="22" y="72" font-family="Arial, sans-serif" font-size="15" fill="#5c4942">Marinated cottage cheese grilled to perfection.</text>
+          <text x="270" y="71" font-family="Arial, sans-serif" font-size="18" fill="#b8894a" font-weight="700">$12.99</text>
+        </g>
+        <g transform="translate(380,0)">
+          <rect x="0" y="0" width="350" height="128" rx="18" fill="#ffffff" filter="url(#shadow)"/>
+          <text x="22" y="42" font-family="Georgia, serif" font-size="24" fill="#2a211d" font-weight="700">Chicken Biryani</text>
+          <text x="22" y="72" font-family="Arial, sans-serif" font-size="15" fill="#5c4942">Fragrant basmati rice with tender chicken and aromatic spices.</text>
+          <text x="270" y="71" font-family="Arial, sans-serif" font-size="18" fill="#b8894a" font-weight="700">$18.50</text>
+        </g>
+        <g transform="translate(760,0)">
+          <rect x="0" y="0" width="350" height="128" rx="18" fill="#ffffff" filter="url(#shadow)"/>
+          <text x="22" y="42" font-family="Georgia, serif" font-size="24" fill="#2a211d" font-weight="700">Chef's Special Pasta</text>
+          <text x="22" y="72" font-family="Arial, sans-serif" font-size="15" fill="#5c4942">A unique pasta creation with seasonal ingredients.</text>
+          <text x="270" y="71" font-family="Arial, sans-serif" font-size="18" fill="#b8894a" font-weight="700">$15.75</text>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(120,885)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="38" fill="#2a211d" font-weight="700">A Glimpse of Hotel Taj</text>
+      <g transform="translate(0,40)">
+        <rect x="0" y="0" width="240" height="170" rx="12" fill="#d2b08d"/>
+        <rect x="260" y="0" width="240" height="170" rx="12" fill="#c38a50"/>
+        <rect x="520" y="0" width="240" height="170" rx="12" fill="#b5825a"/>
+        <rect x="780" y="0" width="240" height="170" rx="12" fill="#d2b08d"/>
+        <rect x="0" y="190" width="240" height="170" rx="12" fill="#b8814a"/>
+        <rect x="260" y="190" width="240" height="170" rx="12" fill="#d9ba90"/>
+      </g>
+    </g>
+
+    <g transform="translate(120,1345)">
+      <text x="0" y="0" font-family="Georgia, serif" font-size="36" fill="#2a211d" font-weight="700">Reserve Your Table</text>
+      <text x="0" y="38" font-family="Arial, sans-serif" font-size="18" fill="#5c4d48">Plan your perfect dining experience with us. Book a table effortlessly.</text>
+      <g transform="translate(0,70)">
+        <rect x="0" y="0" width="540" height="260" rx="18" fill="#ffffff" filter="url(#shadow)"/>
+        <g font-family="Arial, sans-serif" font-size="17" fill="#564a45">
+          <rect x="26" y="22" width="220" height="38" rx="8" fill="#f6f2ef"/>
+          <text x="42" y="46">Your Full Name</text>
+          <rect x="266" y="22" width="220" height="38" rx="8" fill="#f6f2ef"/>
+          <text x="282" y="46">Your Email Address</text>
+          <rect x="26" y="82" width="220" height="38" rx="8" fill="#f6f2ef"/>
+          <text x="42" y="106">Your Phone Number</text>
+          <rect x="266" y="82" width="220" height="38" rx="8" fill="#f6f2ef"/>
+          <text x="282" y="106">Number of Guests</text>
+          <rect x="26" y="142" width="460" height="38" rx="8" fill="#f6f2ef"/>
+          <text x="42" y="166">Date &amp; Time</text>
+          <rect x="26" y="202" width="460" height="40" rx="8" fill="#d7a95a"/>
+          <text x="200" y="228" font-weight="700" fill="#1f130d">Confirm Reservation</text>
+        </g>
+      </g>
+      <g transform="translate(610,70)">
+        <rect x="0" y="0" width="520" height="260" rx="18" fill="#f0e6da"/>
+        <text x="40" y="70" font-family="Georgia, serif" font-size="28" fill="#2a211d" font-weight="700">Find Us</text>
+        <text x="40" y="102" font-family="Arial, sans-serif" font-size="17" fill="#594d49">Hotel Taj, Thatibellam near Amaravathi Road,</text>
+        <text x="40" y="126" font-family="Arial, sans-serif" font-size="17" fill="#594d49">Guntur, Andhra Pradesh 522007</text>
+        <rect x="40" y="150" width="440" height="72" rx="12" fill="#d4b187"/>
+        <text x="205" y="194" font-family="Arial, sans-serif" font-size="18" fill="#2d200d" font-weight="700">MAP VIEW</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,1710)">
+    <rect x="0" y="0" width="1280" height="140" fill="#0d0b0a"/>
+    <text x="120" y="70" font-family="Arial, sans-serif" font-size="18" fill="#f3e7d8">© 2025 Hotel Taj. All rights reserved. | Experience the Authentic Taste of India</text>
+    <g transform="translate(975,38)">
+      <circle cx="18" cy="18" r="18" fill="#f3e7d8" opacity="0.12"/>
+      <circle cx="72" cy="18" r="18" fill="#f3e7d8" opacity="0.12"/>
+      <circle cx="126" cy="18" r="18" fill="#f3e7d8" opacity="0.12"/>
+    </g>
+  </g>
+</svg>
